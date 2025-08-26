@@ -1,0 +1,5 @@
+{
+    "workbench.colorTheme": "Better Solarized Dark Italics",
+    "containers.containerClient": "com.microsoft.visualstudio.containers.docker",
+    "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.dockercompose"
+}

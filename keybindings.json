@@ -1,0 +1,61 @@
+[
+  //buffer and window movements
+  {
+    "key": "ctrl+w v",
+    "command": "workbench.action.splitEditorRight"
+  },
+  {
+    "key": "ctrl+w s",
+    "command": "workbench.action.splitEditorDown"
+  },
+  {
+    "key": "ctrl+w h",
+    "command": "workbench.action.focusLeftGroup"
+  },
+  {
+    "key": "ctrl+w l",
+    "command": "workbench.action.focusRightGroup"
+  },
+  {
+    "key": "ctrl+w k",
+    "command": "workbench.action.focusAboveGroup"
+  },
+  {
+    "key": "ctrl+w j",
+    "command": "workbench.action.focusBelowGroup"
+  },
+  {
+    "key": "ctrl+w q",
+    "command": "workbench.action.closeEditorsInGroup"
+  },
+  {
+    "key": "ctrl+w c",
+    "command": "workbench.action.closeActiveEditor"
+  },
+  //workspace creation and manipulation
+  {
+    "key": "ctrl+alt+n",
+    "command": "workbench.action.newWindow" 
+    // new empty VSCode window (can then save as workspace)
+  },
+  {
+    "key": "ctrl+alt+w",
+    "command": "workbench.action.saveWorkspaceAs"
+    // saves current folders as a .code-workspace
+  },
+  {
+    "key": "ctrl+alt+o",
+    "command": "workbench.action.openWorkspace"
+    // open an existing .code-workspace
+  },
+  {
+    "key": "ctrl+alt+f",
+    "command": "workbench.action.addRootFolder"
+    // add folder to current workspace
+  },
+  //opens and closes a terminal window
+  {
+    "key": "ctrl+alt+t",
+    "command": "workbench.action.terminal.toggleTerminal"
+  }
+]
